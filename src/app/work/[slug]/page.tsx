@@ -10,13 +10,9 @@ interface PageProps {
 }
 
 export async function generateStaticParams() {
-  const current = portfolioProjects.map((project) => ({
+  return portfolioProjects.map((project) => ({
     slug: project.slug,
   }));
-  const aliases = [
-    { slug: 'seyon-lab' },
-  ];
-  return [...current, ...aliases];
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -30,10 +26,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${project.title} — Frameless Hub Case Study`,
+    title: `${project.client} — ${project.title} | Frameless Hub`,
     description: project.overview,
     openGraph: {
-      title: `${project.title} | Frameless Hub`,
+      title: `${project.client} — ${project.title} | Frameless Hub`,
       description: project.overview,
       images: ['/logo.png'],
     },

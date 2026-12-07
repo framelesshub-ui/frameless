@@ -8,36 +8,9 @@ import { projects, WORK_FILTERS, WorkFilter } from '@/data/projects';
 export default function WorkPageContent() {
   const [activeFilter, setActiveFilter] = useState<WorkFilter>('All');
 
-  const filteredProjects = projects.filter((project) => {
-    if (activeFilter === 'All') return true;
-    if (activeFilter === 'YouTube') {
-      return (
-        project.category === 'YouTube' ||
-        project.displayCategory.toLowerCase().includes('youtube')
-      );
-    }
-    if (activeFilter === 'Content') {
-      return (
-        project.category === 'Content' ||
-        project.displayCategory.toLowerCase().includes('content') ||
-        project.displayCategory.toLowerCase().includes('production')
-      );
-    }
-    if (activeFilter === 'Branding') {
-      return (
-        project.category === 'Branding' ||
-        project.displayCategory.toLowerCase().includes('branding') ||
-        project.displayCategory.toLowerCase().includes('identity')
-      );
-    }
-    if (activeFilter === 'Campaigns') {
-      return (
-        project.category === 'Campaigns' ||
-        project.displayCategory.toLowerCase().includes('campaign')
-      );
-    }
-    return project.category === activeFilter;
-  });
+  const filteredProjects = projects.filter(
+    (project) => activeFilter === 'All' || project.category === activeFilter
+  );
 
   return (
     <div className="bg-[var(--color-bg)] text-[var(--color-text)] min-h-screen pt-32 sm:pt-40 pb-28">
@@ -48,14 +21,14 @@ export default function WorkPageContent() {
           <div className="inline-flex items-center gap-2 mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
             <span className="text-[11px] font-mono tracking-[0.2em] uppercase text-[var(--color-muted)]">
-              Portfolio Archive
+              Our work
             </span>
           </div>
           <h1 className="hero-h1 text-[var(--color-text)] font-heading mb-5">
-            Selected Work<span className="text-[#0047ff]">.</span>
+            Selected work<span className="text-[#0047ff]">.</span>
           </h1>
           <p className="body-lead text-base sm:text-xl text-[var(--color-muted)] leading-relaxed">
-            A collection of brands, films and digital work created by Frameless Hub.
+            Brands, channels and campaigns we’ve built and grown.
           </p>
         </div>
 
@@ -124,16 +97,12 @@ export default function WorkPageContent() {
                     <h2 className="text-2xl sm:text-3xl font-bold font-heading text-[var(--color-text)] group-hover:text-[#0047ff] transition-colors">
                       {project.client}
                     </h2>
-                    <p className="text-sm text-[var(--color-text)] font-medium">
+                    <p className="text-sm text-[var(--color-muted)] font-medium">
                       {project.title}
                     </p>
                   </div>
                 </div>
 
-                {/* Project Scope / Title */}
-                <p className="text-base text-[var(--color-text)] font-medium mb-4">
-                  {project.title}
-                </p>
 
                 {/* Overview */}
                 <p className="text-sm text-[var(--color-muted)] leading-relaxed mb-6 font-normal">
@@ -161,12 +130,12 @@ export default function WorkPageContent() {
                   </span>
                 ) : (
                   <span className="text-xs font-mono text-[var(--color-muted)]">
-                    Case Study
+                    Project
                   </span>
                 )}
 
                 <div className="inline-flex items-center gap-1.5 text-xs font-mono font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white/[0.08] group-hover:bg-[#0047ff] text-[var(--color-text)] group-hover:text-white transition-all duration-300">
-                  <span>View Case Study</span>
+                  <span>View project</span>
                   <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </div>
               </div>

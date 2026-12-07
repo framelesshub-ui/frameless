@@ -24,7 +24,7 @@ export default function CaseStudy({ project }: CaseStudyProps) {
             className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[var(--color-muted)] hover:text-[#0047ff] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Back to Selected Work</span>
+            <span>Back to all work</span>
           </Link>
         </div>
 
@@ -32,7 +32,7 @@ export default function CaseStudy({ project }: CaseStudyProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12 sm:mb-16 pb-10 border-b border-[var(--color-border)]">
           <div className="lg:col-span-8">
             <div className="text-xs font-mono uppercase tracking-[0.2em] text-[#0047ff] mb-3 font-semibold">
-              {project.client} • {project.year}
+              {project.title} • {project.year}
             </div>
             <div className="flex items-center gap-5 sm:gap-6">
               {project.logo && (
@@ -46,7 +46,7 @@ export default function CaseStudy({ project }: CaseStudyProps) {
               )}
               <div>
                 <h1 className="hero-h1 text-[var(--color-text)] font-heading mb-0">
-                  {project.title}
+                  {project.client}
                 </h1>
               </div>
             </div>
@@ -117,9 +117,9 @@ export default function CaseStudy({ project }: CaseStudyProps) {
             <div className="px-6 py-4 bg-[var(--color-tint)] border-t border-[var(--color-border)] flex items-center justify-between text-xs font-mono">
               <span className="flex items-center gap-2 text-[var(--color-text)]">
                 <span className="w-2 h-2 rounded-full bg-[#0047ff]" />
-                <strong className="font-semibold">Featured Film &amp; Production Master</strong>
+                <strong className="font-semibold">Featured video</strong>
               </span>
-              <span className="text-[var(--color-muted)]">Cinema Grade • 4K Mastering</span>
+              <span className="text-[var(--color-muted)]">{project.client}</span>
             </div>
           </div>
         )}
@@ -128,9 +128,9 @@ export default function CaseStudy({ project }: CaseStudyProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 py-8 mb-16 sm:mb-24 border-b border-[var(--color-border)]">
           {/* Overview */}
           <div className="lg:col-span-7">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-[var(--color-muted)] mb-4">
+            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[var(--color-muted)] mb-4">
               Overview
-            </h2>
+            </p>
             <p className="body-lead text-lg sm:text-2xl text-[var(--color-text)] font-normal leading-relaxed">
               {project.overview}
             </p>
@@ -138,9 +138,9 @@ export default function CaseStudy({ project }: CaseStudyProps) {
 
           {/* What We Did */}
           <div className="lg:col-span-5 p-8 rounded-2xl bg-[var(--color-tint)] border border-[var(--color-border)]">
-            <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-[#0047ff] mb-6 font-semibold">
-              What We Did
-            </h2>
+            <p className="text-xs font-mono uppercase tracking-[0.2em] text-[#0047ff] mb-6 font-semibold">
+              What we did
+            </p>
             <div className="flex flex-wrap gap-2.5">
               {project.deliverables.map((item) => (
                 <span
@@ -158,7 +158,7 @@ export default function CaseStudy({ project }: CaseStudyProps) {
         {project.verifiedResult && (
           <div className="mb-20 sm:mb-28 p-8 sm:p-12 rounded-2xl bg-[var(--color-tint)] border border-[var(--color-border)]">
             <div className="text-xs font-mono uppercase tracking-[0.2em] text-[#0047ff] mb-2 font-semibold">
-              Verified Result
+              Result
             </div>
             <div className="text-3xl sm:text-5xl font-bold font-heading text-[var(--color-text)] tracking-tight">
               {project.verifiedResult}

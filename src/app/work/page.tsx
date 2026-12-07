@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import WorkPageContent from '@/components/WorkPageContent';
 
 export const metadata: Metadata = {
-  title: 'Work — Frameless Hub',
+  title: 'Projects — Frameless Hub',
   description:
-    'A collection of brands, films and digital work created by Frameless Hub. Premium Creative Agency in Chennai, India.',
+    'Selected work by Frameless Hub: YouTube channels, content and brand identities for Birlas Parvai, Supratha Wellness, Frameless Media and ORA Kitchen.',
   openGraph: {
-    title: 'Work — Frameless Hub',
+    title: 'Projects — Frameless Hub',
     description:
-      'A collection of brands, films and digital work created by Frameless Hub. Premium Creative Agency in Chennai, India.',
+      'Selected work by Frameless Hub: YouTube channels, content and brand identities for Birlas Parvai, Supratha Wellness, Frameless Media and ORA Kitchen.',
   },
 };
 

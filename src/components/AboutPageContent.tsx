@@ -16,14 +16,14 @@ export default function AboutPageContent() {
           <div className="inline-flex items-center gap-2 mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
             <span className="text-[11px] font-mono tracking-[0.2em] uppercase text-[var(--color-muted)]">
-              About Frameless Hub
+              About us
             </span>
           </div>
           <h1 className="hero-h1 text-[var(--color-text)] font-heading mb-6">
             Made to stand apart<span className="text-[#0047ff]">.</span>
           </h1>
           <p className="body-lead text-lg sm:text-2xl text-[var(--color-muted)] leading-relaxed font-normal">
-            We believe better creative starts with better thinking. Frameless Hub brings together ideas, craft, and execution to create work that is clear, purposeful, and memorable.
+            Frameless Hub is a creative media agency in Chennai. We help brands get seen through strategy, design, film and social media, all from one team.
           </p>
         </div>
 
@@ -61,7 +61,7 @@ export default function AboutPageContent() {
         {/* WHAT WE BELIEVE */}
         <div className="mb-24 sm:mb-32">
           <div className="text-[11px] font-mono tracking-[0.2em] uppercase text-[var(--color-muted)] mb-8">
-            What We Believe
+            What we believe
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-12">
@@ -91,7 +91,7 @@ export default function AboutPageContent() {
               </div>
               <h2 className="text-2xl font-bold font-heading text-[var(--color-text)] mb-2">Measure what matters.</h2>
               <p className="text-sm sm:text-base text-[var(--color-muted)] leading-relaxed">
-                We care about the impact the work creates, not just how it looks.
+                We care about what the work achieves, not just how it looks.
               </p>
             </div>
           </div>
@@ -100,10 +100,10 @@ export default function AboutPageContent() {
         {/* BEHIND THE WORK: Black rounded block for studio identity */}
         <div className="about-black-block p-8 sm:p-14 lg:p-16 mb-24 sm:mb-32">
           <div className="text-[11px] font-mono tracking-[0.2em] uppercase text-[#71717A] mb-4">
-            Behind the Work
+            Behind the work
           </div>
           <p className="font-heading text-xl sm:text-2xl text-white font-medium leading-relaxed max-w-3xl mb-12">
-            The ideas, shoots, edits, campaigns, and details all come from real people working closely together.
+            Every idea, shoot, edit and campaign comes from a small team working closely with you.
           </p>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start pt-8 border-t border-white/15">
@@ -114,17 +114,14 @@ export default function AboutPageContent() {
               </div>
               <h3 className="text-2xl font-bold font-heading text-white mb-1">Rithik B</h3>
               <div className="text-xs font-mono text-[#0047ff] uppercase tracking-wider mb-6 font-semibold">
-                Founder &amp; Managing Director
+                Founder
               </div>
               <div className="space-y-4 text-sm text-[#A1A1AA] leading-relaxed">
                 <p>
-                  Rithik B is the founder of Frameless Hub, a premium creative media agency built at the intersection of storytelling, design, and strategy.
+                  Rithik started Frameless Hub out of a love for visual storytelling — and a belief that brands deserve work that is both beautiful and built to perform.
                 </p>
                 <p>
-                  What began with a passion for visual storytelling evolved into an agency helping brands communicate with greater clarity, character, and impact.
-                </p>
-                <p>
-                  Today, Rithik leads Frameless Hub with a focus on creative excellence, strategic thinking, and building work that moves brands forward.
+                  He leads every project personally, from the first idea to the final cut.
                 </p>
               </div>
             </div>
@@ -135,16 +132,13 @@ export default function AboutPageContent() {
                 About Frameless Hub
               </h3>
               <p className="text-base sm:text-lg text-white font-medium leading-relaxed">
-                Frameless Hub is a premium creative media agency built for brands that want to stand apart.
+                We bring strategy, design, film and digital marketing together under one roof.
               </p>
               <p className="text-sm sm:text-base leading-relaxed">
-                We bring together strategy, storytelling, design, and digital execution to create work that is not only visually compelling, but built with purpose.
-              </p>
-              <p className="text-sm sm:text-base leading-relaxed">
-                From brand identity and content creation to social media, digital experiences, and performance campaigns, we help businesses turn ideas into distinctive brands and meaningful digital presence.
+                So your brand looks and sounds the same everywhere it shows up — from your logo and Instagram grid to a YouTube channel with millions of views.
               </p>
               <p className="text-base sm:text-lg text-white font-medium leading-relaxed pt-4 border-t border-white/15">
-                We don’t just create content. We build how your brand is seen, remembered, and experienced.
+                We don’t just make content. We shape how your brand is seen and remembered.
               </p>
             </div>
           </div>
@@ -165,7 +159,7 @@ export default function AboutPageContent() {
             href="/contact"
             className="glass-btn-blue text-xs font-semibold py-3.5 px-8"
           >
-            <span>Start a Project</span>
+            <span>Start a project</span>
             <ArrowUpRight className="w-4 h-4 ml-2 inline-block" />
           </Link>
         </div>

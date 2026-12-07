@@ -53,7 +53,7 @@ export default function FeaturedWorkShowcase() {
   const [videoToPlay, setVideoToPlay] = useState<{ url: string; title: string; channelUrl?: string } | null>(null);
   const { openScopingModal } = useScopingModal();
 
-  // Filter projects to match the 5 flagship clients in order
+  // Featured clients, in this order
   const featuredProjects: Project[] = FEATURED_SLUGS.map((slug) => {
     const found = projects.find((p) => p.slug === slug);
     if (found) return found;
@@ -82,15 +82,15 @@ export default function FeaturedWorkShowcase() {
           <div>
             <div className="flex items-center gap-2.5 text-[11px] font-mono tracking-[0.25em] uppercase text-[#0047ff] mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-              <span>03 / Featured Work Showcase</span>
+              <span>03 / Featured work</span>
             </div>
             <h2 className="section-h2 text-[var(--color-text)] font-heading">
-              Crafted for cultural resonance &amp; verified scale<span className="text-[#0047ff]">.</span>
+              Work that gets watched<span className="text-[#0047ff]">.</span>
             </h2>
           </div>
 
           <p className="body-lead text-sm sm:text-base text-[var(--color-muted)] max-w-md font-normal leading-relaxed">
-            Hover or tap to explore client transformations across commercial film, visual identity, and high-retention media.
+            Brands we’ve helped grow on YouTube, Instagram and beyond. Tap a client to see what we did.
           </p>
         </div>
 
@@ -326,7 +326,7 @@ export default function FeaturedWorkShowcase() {
                         )}
 
                         <AnimatedButton
-                          text="Examine Case Study"
+                          text="See the project"
                           showArrow
                           variant="secondary"
                           size="sm"
@@ -360,7 +360,7 @@ export default function FeaturedWorkShowcase() {
                 key={project.slug}
                 role="button"
                 tabIndex={0}
-                aria-label={`Examine case study: ${project.client}`}
+                aria-label={`See the project: ${project.client}`}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
@@ -454,7 +454,7 @@ export default function FeaturedWorkShowcase() {
                       </a>
                     )}
                     <span className="inline-flex items-center gap-1 text-[11px] font-mono text-white/90 uppercase font-semibold">
-                      <span>Examine</span>
+                      <span>View</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
@@ -467,13 +467,13 @@ export default function FeaturedWorkShowcase() {
         {/* ── Bottom Link to Full Portfolio Archive ── */}
         <div className="mt-12 sm:mt-16 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-8 border-t border-[var(--color-border)]">
           <div className="text-xs font-mono text-[var(--color-muted)]">
-            Explore 7 full case studies across branding, commercial film, and digital platforms.
+            Every project with the full story, results and links.
           </div>
           <Link
             href="/work"
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-mono uppercase tracking-wider text-[var(--color-text)] hover:text-[#0047ff] transition-colors group font-semibold"
           >
-            <span>View Complete Portfolio Archive</span>
+            <span>See all projects</span>
             <ArrowUpRight className="w-4 h-4 text-[#0047ff] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
         </div>

@@ -7,11 +7,12 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mqenkryn';
 
 const SERVICE_OPTIONS = [
   'Branding',
+  'Strategy',
   'Video Production',
   'YouTube Management',
-  'Digital Growth',
-  'Full Creative Direction',
-  'Other',
+  'Social Media',
+  'Performance Marketing',
+  'Not sure yet',
 ];
 
 export default function ContactForm() {

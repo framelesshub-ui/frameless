@@ -101,17 +101,17 @@ export default function ContactPageContent() {
               <div className="p-5 rounded-2xl bg-[var(--color-tint)] border border-[var(--color-border)]">
                 <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#0047ff] mb-2">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Interactive HUD Scoping</span>
+                  <span>Prefer a guided brief?</span>
                 </div>
                 <p className="text-xs text-[var(--color-muted)] mb-4 leading-relaxed">
-                  Prefer a guided wizard? Configure deliverables, timeline, and generate an instant WhatsApp or Email brief in 60 seconds.
+                  Answer a few quick questions and send your brief on WhatsApp or email in about a minute.
                 </p>
                 <button
                   type="button"
                   onClick={() => openScopingModal()}
                   className="glass-btn-blue w-full text-xs font-semibold py-2.5 px-4 flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Launch Scoping Wizard</span>
+                  <span>Build your brief</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -120,7 +120,7 @@ export default function ContactPageContent() {
             {/* Note */}
             <div className="pt-6 border-t border-[var(--color-border)]">
               <p className="text-xs text-[var(--color-muted)] leading-relaxed">
-                We review every inquiry directly. You will hear back from our core team within 24 to 48 hours.
+                We read every message ourselves and reply within 24–48 hours.
               </p>
             </div>
 

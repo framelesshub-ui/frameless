@@ -5,10 +5,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 const STATEMENT_WORDS = [
-  'Great', 'brands', 'are', 'never', 'built', 'on', 'noise', 'or', 'disposable', 'templates.',
-  'We', 'merge', 'uncompromising', 'strategic', 'clarity', 'with', 'cinematic', 'execution', '—',
-  'crafting', 'visual', 'identities,', 'original', 'film', 'campaigns,', 'and', 'digital', 'systems',
-  'that', 'command', 'immediate', 'attention', 'and', 'stay', 'in', 'mind.'
+  'Great', 'brands', 'aren’t', 'built', 'on', 'noise.',
+  'We', 'pair', 'clear', 'strategy', 'with', 'real', 'craft', '—',
+  'to', 'make', 'identities,', 'films', 'and', 'content', 'people', 'remember.'
 ];
 
 export default function EditorialStatement() {
@@ -80,10 +79,10 @@ export default function EditorialStatement() {
           <div className="mt-12 sm:mt-16 flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-8 border-t border-[var(--color-border)] text-xs font-mono text-[var(--color-muted)]">
             <div className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-              <span className="uppercase tracking-widest">FRAMELESS HUB METHODOLOGY</span>
+              <span className="uppercase tracking-widest">How we think</span>
             </div>
             <div className="uppercase tracking-widest text-[var(--color-muted)]">
-              CHENNAI ✦ ZERO COMPROMISE ✦ HIGH IMPACT
+              Chennai ✦ Strategy ✦ Film ✦ Growth
             </div>
           </div>
         </div>

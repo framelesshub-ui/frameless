@@ -48,7 +48,7 @@ export const SERVICES = [
 ] as const;
 
 // ── Portfolio Categories ──────────────────────────
-export const PORTFOLIO_CATEGORIES = ['All', 'Content', 'Branding', 'YouTube', 'Campaigns'] as const;
+export const PORTFOLIO_CATEGORIES = ['All', 'YouTube', 'Content', 'Branding'] as const;
 
 // ── Testimonials ─────────────────────────────────
 export const TESTIMONIALS = [
@@ -69,12 +69,6 @@ export const TESTIMONIALS = [
     role: 'Client',
     text: 'Deliciously crafted visual content! They beautifully captured the essence and heritage of our restaurant in high-converting brand identity.',
     avatar: 'OK',
-  },
-  {
-    name: 'Seyon Lab',
-    role: 'Client',
-    text: 'Outstanding tech-product visual storytelling. They simplified our complex technical capabilities into an engaging identity.',
-    avatar: 'SL',
   },
 ] as const;
 

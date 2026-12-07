@@ -3,7 +3,10 @@ export interface Capability {
   id: string;
   title: string;
   description: string;
+  /** Short items shown on the home page columns. */
   services: string[];
+  /** Matching entries in SERVICES (src/data/services.ts) for the Services page. */
+  serviceIds: string[];
 }
 
 export const CAPABILITIES: Capability[] = [
@@ -11,28 +14,32 @@ export const CAPABILITIES: Capability[] = [
     number: '01',
     id: 'strategy',
     title: 'STRATEGY',
-    description: 'We clarify your message and plan campaigns that connect with the right audience.',
-    services: ['Brand Planning', 'Campaign Planning', 'Content Planning'],
+    description: 'Know who you’re talking to and what to say before anything gets made.',
+    services: ['Brand Planning', 'Content Planning', 'Campaign Planning'],
+    serviceIds: ['brand-strategy'],
   },
   {
     number: '02',
     id: 'branding',
     title: 'BRANDING',
-    description: 'Distinctive visual identities, logos, and guidelines crafted to endure.',
-    services: ['Logo & Brand Identity', 'Visual Design', 'Creative Direction'],
+    description: 'A logo, look and voice that make your brand easy to recognise and remember.',
+    services: ['Logo & Brand Identity', 'Brand Guidelines', 'Packaging & Print'],
+    serviceIds: ['branding-design'],
   },
   {
     number: '03',
     id: 'content',
     title: 'CONTENT',
-    description: 'Cinematic films, photography, and high-retention video engineered for digital platforms.',
-    services: ['Photography', 'Video Production', 'Video Editing', 'Original Content'],
+    description: 'Videos, reels and photos made for the platforms your audience actually uses.',
+    services: ['Content Creation', 'Video Production', 'Photography', 'Post Production'],
+    serviceIds: ['content-creation', 'video-production', 'photography', 'post-production'],
   },
   {
     number: '04',
     id: 'growth',
     title: 'GROWTH',
-    description: 'Data-driven paid ads, social distribution, and ongoing campaign optimization.',
-    services: ['Social Media Marketing', 'Paid Ads', 'Campaign Improvement'],
+    description: 'Channels and campaigns that turn views into followers, leads and sales.',
+    services: ['YouTube Management', 'Social Media Management', 'Performance Marketing'],
+    serviceIds: ['youtube-management', 'social-media-management', 'performance-marketing'],
   },
 ];

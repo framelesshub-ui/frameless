@@ -4,11 +4,11 @@ import ContactPageContent from '@/components/ContactPageContent';
 export const metadata: Metadata = {
   title: 'Contact — Frameless Hub',
   description:
-    'Let’s make something great. Tell us what you’re working on and what you need. Frameless Hub, Chennai, India.',
+    'Tell us what you’re working on. Email, WhatsApp or send a quick brief — we reply within 24–48 hours. Frameless Hub, Chennai.',
   openGraph: {
     title: 'Contact — Frameless Hub',
     description:
-      'Let’s make something great. Tell us what you’re working on and what you need. Frameless Hub, Chennai, India.',
+      'Tell us what you’re working on. Email, WhatsApp or send a quick brief — we reply within 24–48 hours. Frameless Hub, Chennai.',
   },
 };
 

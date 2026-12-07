@@ -59,13 +59,6 @@ export const OUR_CLIENTS: ClientItem[] = [
     logo: '/media/clients/ora-kitchen.png',
     instagramUrl: 'https://www.instagram.com/orakitchen.official/',
   },
-  {
-    id: 'seyon-lab',
-    name: 'Seyon Lab',
-    category: 'CRM & Technology',
-    description: 'A CRM-focused technology company building solutions for modern business operations and customer management.',
-    services: ['Social Media Support', 'Creative Consultation'],
-  },
 ];
 
 export const CLIENT_GROUPS: ClientGroup[] = [

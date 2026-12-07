@@ -66,7 +66,7 @@ export default function ProjectInspectorDrawer({
           <div className="flex items-center gap-2.5">
             <span className="w-2 h-2 rounded-full bg-[#0047ff]" />
             <span className="text-xs font-mono tracking-[0.2em] uppercase text-white/80 font-bold">
-              Case Study Spotlight
+              Project
             </span>
           </div>
 
@@ -135,9 +135,9 @@ export default function ProjectInspectorDrawer({
               <div className="px-4 py-2.5 bg-black/60 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-white/70">
                 <span className="flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-                  <span>Cinematic Production Preview</span>
+                  <span>Featured video</span>
                 </span>
-                <span className="text-white/40">1080p • 24FPS</span>
+                <span className="text-white/40">{project.client}</span>
               </div>
             </div>
           )}
@@ -145,27 +145,23 @@ export default function ProjectInspectorDrawer({
           {/* Section 1: Overview & Strategic Challenge */}
           <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-3">
             <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#0047ff] font-semibold">
-              The Strategic Hurdle
+              Overview
             </div>
             <p className="text-sm text-white/90 leading-relaxed font-normal">
-              {project.challenge || project.overview}
+              {project.overview}
             </p>
           </div>
 
           {/* Section 2: What We Delivered & Strategy */}
           <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-4">
             <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#0047ff] font-semibold">
-              Creative Strategy &amp; Execution
+              What we did
             </div>
-            <p className="text-sm text-white/90 leading-relaxed font-normal">
-              {project.strategy ||
-                'Paced scene rhythms, custom visual hooks, and structured creative positioning engineered for maximum cultural relevance and audience stickiness.'}
-            </p>
 
             {/* Deliverables Checklist */}
             <div className="pt-2">
               <div className="text-xs font-mono uppercase tracking-wider text-white/50 mb-2.5">
-                Delivered Assets:
+                Services:
               </div>
               <div className="flex flex-wrap gap-2">
                 {project.deliverables.map((item) => (
@@ -186,10 +182,10 @@ export default function ProjectInspectorDrawer({
             <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/[0.08] space-y-3">
               <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#0047ff] font-semibold flex items-center gap-2">
                 <Sparkles className="w-3.5 h-3.5 text-[#0047ff]" />
-                <span>Live Client Channels &amp; Platforms</span>
+                <span>See their channels</span>
               </div>
               <p className="text-xs text-white/70 leading-relaxed font-normal">
-                Direct links to live audience-facing platforms developed, scaled, or managed by Frameless Hub:
+                Live channels we create content for or manage:
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
                 {project.youtubeUrl && (
@@ -224,13 +220,13 @@ export default function ProjectInspectorDrawer({
           <div className="p-6 rounded-2xl bg-gradient-to-br from-[#0047ff]/15 via-black/40 to-black/20 border border-[#0047ff]/40 space-y-3">
             <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.2em] text-[#0047ff] font-semibold">
               <TrendingUp className="w-4 h-4 text-[#0047ff]" />
-              <span>Verified Impact &amp; Results</span>
+              <span>Result</span>
             </div>
             <div className="text-2xl sm:text-3xl font-heading font-black text-white tracking-tight">
               {project.verifiedResult || 'Verified High-Retention Production'}
             </div>
             <p className="text-xs text-white/60 font-normal leading-relaxed">
-              Performance verified through organic channel performance metrics, platform analytics, and measurable client revenue lift.
+              What the work achieved for the client.
             </p>
           </div>
         </div>

@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return [
+      // Removed client — send old links to the portfolio instead of a 404
+      { source: '/work/seyon-lab', destination: '/work', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

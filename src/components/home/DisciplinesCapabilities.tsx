@@ -11,30 +11,30 @@ import AnimatedButton from '@/components/AnimatedButton';
 const STUDIO_STANDARDS = [
   {
     num: '01',
-    title: 'Zero Disposable Templates',
+    title: 'No templates',
     description:
-      'We reject off-the-shelf formulas and generic aesthetic trends. Every brand identity, color system, and typographic hierarchy is forged from deep audience psychology and singular market positioning.',
+      'Every identity, film and campaign starts from your brand and your audience — not a trend we copied from someone else.',
     icon: Compass,
   },
   {
     num: '02',
-    title: 'Cinema-Grade Optical Craft',
+    title: 'Made for the screen',
     description:
-      'Our productions are filmed on 4K DCI optical cinema glass with high dynamic range, nuanced color calibration, and bespoke 32-bit spatial sound design engineered for full acoustic immersion.',
+      'We shoot, edit and finish with professional cameras, lighting and sound — made for how people actually watch today, phone first.',
     icon: Sparkles,
   },
   {
     num: '03',
-    title: 'Audience Retention Rigor',
+    title: 'Built to be watched',
     description:
-      'Great visuals are worthless without engagement. We engineer hook architecture, episodic narrative arcs, and dynamic editorial pacing that consistently generate millions of organic views.',
+      'Strong hooks, tight pacing and clear stories. It’s how our clients’ videos have crossed 10M+ views.',
     icon: Zap,
   },
   {
     num: '04',
-    title: 'Direct Leadership Access',
+    title: 'Direct access',
     description:
-      'You partner directly with our founder and principal craftspeople. No layers of account managers, no junior delegating, and zero agency bureaucratic bloat from day one to master delivery.',
+      'You work with the founder and the people making your work. No layers of account managers in between.',
     icon: ShieldCheck,
   },
 ];
@@ -112,14 +112,14 @@ export default function DisciplinesCapabilities() {
             <div className="max-w-2xl">
               <div className="flex items-center gap-2.5 text-[11px] font-mono tracking-[0.25em] uppercase text-[#0047ff] mb-3">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-                <span>05 / Disciplines &amp; Capabilities</span>
+                <span>05 / What we do</span>
               </div>
               <h2 className="section-h2 text-[var(--color-text)] font-heading">
-                What we engineer<span className="text-[#0047ff]">.</span>
+                What we do<span className="text-[#0047ff]">.</span>
               </h2>
             </div>
             <p className="body-lead text-base sm:text-lg text-[var(--color-muted)] max-w-md leading-relaxed">
-              Four specialized creative divisions operating as one unified studio—eliminating fragmented vendor handoffs.
+              Four teams under one roof, so your strategy, design, shoot and growth never get lost between agencies.
             </p>
           </div>
 
@@ -139,7 +139,7 @@ export default function DisciplinesCapabilities() {
                       0{idx + 1}
                     </span>
                     <span className="text-[10px] font-mono uppercase text-[var(--color-muted)] tracking-wider">
-                      DIVISION
+                      Team
                     </span>
                   </div>
 
@@ -155,7 +155,7 @@ export default function DisciplinesCapabilities() {
                 {/* Sub-services list */}
                 <div className="border-t border-[var(--color-border)] pt-4 space-y-2.5">
                   <div className="text-[10px] font-mono uppercase tracking-wider text-[var(--color-muted)] mb-3">
-                    Deliverables:
+                    Includes:
                   </div>
                   {cap.services.map((service) => (
                     <div
@@ -177,14 +177,14 @@ export default function DisciplinesCapabilities() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 sm:mb-16">
             <div>
               <div className="text-xs font-mono uppercase tracking-[0.2em] text-[#0047ff] mb-2 font-semibold">
-                Studio Standards
+                How we work
               </div>
               <h3 className="text-2xl sm:text-4xl font-bold font-heading text-[var(--color-text)] tracking-tight">
-                Our code of craftsmanship<span className="text-[#0047ff]">.</span>
+                Four promises we keep<span className="text-[#0047ff]">.</span>
               </h3>
             </div>
             <p className="body-lead text-sm sm:text-base text-[var(--color-muted)] max-w-md leading-relaxed">
-              How we protect quality, accelerate turnaround, and guarantee high-impact client outcomes.
+              On every project, big or small.
             </p>
           </div>
 
@@ -216,7 +216,7 @@ export default function DisciplinesCapabilities() {
                   </div>
 
                   <div className="pt-6 mt-6 border-t border-[var(--color-border)] flex items-center justify-between text-xs font-mono text-[var(--color-muted)]">
-                    <span className="uppercase tracking-widest text-[#0047ff]">UNCOMPROMISED STANDARD</span>
+                    <span className="uppercase tracking-widest text-[#0047ff]">Our promise</span>
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
                   </div>
                 </div>
@@ -236,15 +236,15 @@ export default function DisciplinesCapabilities() {
           <div className="max-w-4xl relative z-10 space-y-8">
             <div className="flex items-center gap-2.5 text-[11px] font-mono tracking-[0.25em] uppercase text-[#0047ff]">
               <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-              <span>Studio Philosophy &amp; Leadership</span>
+              <span>A note from the founder</span>
             </div>
 
             <h3 className="section-h2 text-white font-heading">
-              Built on truth. Executed with conviction.
+              Built on honest work.
             </h3>
 
             <blockquote className="font-heading text-xl sm:text-2xl md:text-3xl text-white font-medium leading-relaxed tracking-tight border-l-2 border-[#0047ff] pl-6 sm:pl-8 my-6">
-              “Great creative work never asks for permission. We bridge rigorous business strategy with raw optical emotion—building brands and films that command authority and stay in mind for years to come.”
+              “Good creative work earns attention. We pair clear business thinking with real craft, so the brands and films we make are remembered long after the scroll.”
             </blockquote>
 
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-8 border-t border-white/15">
@@ -253,12 +253,12 @@ export default function DisciplinesCapabilities() {
                   Rithik B
                 </div>
                 <div className="text-xs sm:text-sm font-mono text-[#0047ff] uppercase tracking-wider mt-0.5">
-                  Founder &amp; Creative Director — Frameless Hub
+                  Founder, Frameless Hub
                 </div>
               </div>
 
               <AnimatedButton
-                text="Start a Project Brief"
+                text="Start a project"
                 showArrow
                 variant="primary"
                 size="sm"

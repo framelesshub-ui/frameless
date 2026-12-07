@@ -14,7 +14,7 @@ export default function FinalCTA() {
           {/* Eyebrow Label */}
           <div className="flex items-center gap-2.5 text-[11px] font-mono tracking-[0.25em] uppercase text-[#0047ff] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0047ff]" />
-            <span>06 / Get in Touch</span>
+            <span>06 / Get in touch</span>
           </div>
 
           {/* Section Heading */}
@@ -23,7 +23,7 @@ export default function FinalCTA() {
           </h2>
 
           <p className="body-lead text-base sm:text-lg text-[var(--color-muted)] max-w-2xl leading-relaxed mb-12">
-            Let’s talk about your next brand milestone, video campaign, or complete digital transformation.
+            Tell us about your next launch, video series or brand refresh. We reply within 24–48 hours.
           </p>
 
           {/* Action Buttons: AnimatedButton components */}
