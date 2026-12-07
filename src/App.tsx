@@ -7,6 +7,7 @@ import InteractiveScrollRail from './components/InteractiveScrollRail';
 import { ScopingModalProvider } from './context/ScopingModalContext';
 import ProjectScopingModal from './components/ProjectScopingModal';
 
+import FestiveSnow from './components/festive/FestiveSnow';
 import HomePage from './pages/HomePage';
 import ServicesPage from './pages/ServicesPage';
 import WorkPage from './pages/WorkPage';
@@ -108,6 +109,7 @@ export function App() {
 
         {/* 4. Global HUD Project Scoping Wizard */}
         <ProjectScopingModal />
+        <FestiveSnow />
       </div>
     </ScopingModalProvider>
   );

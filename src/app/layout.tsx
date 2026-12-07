@@ -8,6 +8,7 @@ import CinematicIntro from '@/components/CinematicIntro';
 import InteractiveScrollRail from '@/components/InteractiveScrollRail';
 import { ScopingModalProvider } from '@/context/ScopingModalContext';
 import ProjectScopingModal from '@/components/ProjectScopingModal';
+import FestiveSnow from '@/components/festive/FestiveSnow';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://framelesshub.com'),
@@ -240,6 +241,7 @@ export default function RootLayout({
             <Footer />
           </SmoothScroll>
           <ProjectScopingModal />
+          <FestiveSnow />
         </ScopingModalProvider>
       </body>
     </html>

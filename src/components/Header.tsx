@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import ThemeToggle from './ThemeToggle';
 import { useScopingModal } from '@/context/ScopingModalContext';
 import AnimatedButton from '@/components/AnimatedButton';
+import OfferBar from '@/components/festive/OfferBar';
 
 interface HeaderProps {
   currentRoute?: string;
@@ -104,12 +105,15 @@ export default function Header({ currentRoute, onNavigate }: HeaderProps) {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'py-3 sm:py-3.5 nav-frosted'
-          : 'py-5 sm:py-6 bg-transparent border-b border-transparent'
+        isScrolled ? 'nav-frosted' : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <div className="editorial-container flex items-center justify-between gap-1.5 min-[380px]:gap-2 sm:gap-4">
+      <OfferBar hidden={isScrolled} />
+      <div
+        className={`editorial-container flex items-center justify-between gap-1.5 min-[380px]:gap-2 sm:gap-4 transition-all duration-300 ${
+          isScrolled ? 'py-3 sm:py-3.5' : 'py-5 sm:py-6'
+        }`}
+      >
         {/* Left: Brand Logo + Wordmark */}
         <Link
           href="/#hero"
