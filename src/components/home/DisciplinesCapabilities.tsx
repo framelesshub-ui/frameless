@@ -7,6 +7,7 @@ import { Sparkles, ShieldCheck, Zap, Compass } from 'lucide-react';
 import { CAPABILITIES } from '@/data/capabilities';
 import { useScopingModal } from '@/context/ScopingModalContext';
 import AnimatedButton from '@/components/AnimatedButton';
+import FounderAvatar from '@/components/FounderAvatar';
 
 const STUDIO_STANDARDS = [
   {
@@ -248,13 +249,16 @@ export default function DisciplinesCapabilities() {
             </blockquote>
 
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 pt-8 border-t border-white/15">
-              <div>
+              <div className="flex items-center gap-4">
+                <FounderAvatar size={64} />
+                <div>
                 <div className="text-base sm:text-lg font-bold font-heading text-white">
                   Rithik B
                 </div>
                 <div className="text-xs sm:text-sm font-mono text-[#0047ff] uppercase tracking-wider mt-0.5">
                   Founder &amp; CEO, Frameless Hub
                 </div>
+              </div>
               </div>
 
               <AnimatedButton

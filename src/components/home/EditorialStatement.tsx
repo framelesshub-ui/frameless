@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import CameraAssembly from './CameraAssembly';
 
 const STATEMENT_WORDS = [
   'Great', 'brands', 'aren’t', 'built', 'on', 'noise.',
@@ -50,7 +51,8 @@ export default function EditorialStatement() {
       className="py-24 sm:py-36 bg-[var(--color-bg)] text-[var(--color-text)] border-t border-[var(--color-border)] relative overflow-hidden scroll-mt-20"
     >
       <div className="editorial-container">
-        <div className="max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.45fr_1fr] gap-14 lg:gap-16 items-center">
+        <div>
           {/* Eyebrow Label */}
           <div className="flex items-center gap-3 mb-10">
             <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-[#0047ff] font-semibold">
@@ -60,7 +62,7 @@ export default function EditorialStatement() {
           </div>
 
           {/* Large Editorial Reveal Statement with Preserved Native Whitespace */}
-          <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.28] text-[var(--color-text)]">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-semibold tracking-tight leading-[1.28] text-[var(--color-text)]">
             {STATEMENT_WORDS.map((word, i) => (
               <React.Fragment key={i}>
                 <span
@@ -85,6 +87,8 @@ export default function EditorialStatement() {
               Chennai ✦ Strategy ✦ Film ✦ Growth
             </div>
           </div>
+        </div>
+        <CameraAssembly />
         </div>
       </div>
     </section>

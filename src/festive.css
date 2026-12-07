@@ -479,3 +479,29 @@ html[data-theme="dark"] .fx-wa-link { color: #3ddc97; }
     animation: none !important;
   }
 }
+
+/* ---------- Scroll-built camera rig (home philosophy section) ---------- */
+:root,
+html[data-theme="light"],
+html:not([data-theme="dark"]) {
+  --cam-hi: #f4f6fb;
+  --cam-lo: #d9deea;
+  --cam-stroke: #1b2a52;
+  --cam-accent: #0047ff;
+  --cam-shadow: rgba(0, 30, 120, 0.12);
+  --cam-label: #5b6170;
+}
+html[data-theme="dark"] {
+  --cam-hi: #2a3247;
+  --cam-lo: #0d111c;
+  --cam-stroke: #7fa6ff;
+  --cam-accent: #0047ff;
+  --cam-shadow: rgba(0, 71, 255, 0.25);
+  --cam-label: #9aa3b8;
+}
+.fx-cam svg { filter: drop-shadow(0 20px 40px rgba(0, 71, 255, 0.18)); }
+.fx-cam svg.is-rolling { filter: drop-shadow(0 20px 50px rgba(0, 71, 255, 0.35)); }
+.fx-cam-blink { animation: fx-blink 1s steps(2, start) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .fx-cam-blink { animation: none; }
+}

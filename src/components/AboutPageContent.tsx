@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import AnimatedCounter from './AnimatedCounter';
 import { siteStats } from '@/data/stats';
+import FounderAvatar from './FounderAvatar';
 
 export default function AboutPageContent() {
   return (
@@ -109,9 +110,7 @@ export default function AboutPageContent() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start pt-8 border-t border-white/15">
             {/* Leadership Profile */}
             <div className="lg:col-span-5 p-8 rounded-2xl bg-white/5 border border-white/10">
-              <div className="w-14 h-14 rounded-full bg-white/10 border border-white/20 mb-6 flex items-center justify-center text-lg font-bold text-white font-mono">
-                RB
-              </div>
+              <FounderAvatar size={112} className="mb-6" />
               <h3 className="text-2xl font-bold font-heading text-white mb-1">Rithik B</h3>
               <div className="text-xs font-mono text-[#0047ff] uppercase tracking-wider mb-6 font-semibold">
                 Founder &amp; CEO
