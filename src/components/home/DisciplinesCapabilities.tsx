@@ -253,7 +253,7 @@ export default function DisciplinesCapabilities() {
                   Rithik B
                 </div>
                 <div className="text-xs sm:text-sm font-mono text-[#0047ff] uppercase tracking-wider mt-0.5">
-                  Founder, Frameless Hub
+                  Founder &amp; CEO, Frameless Hub
                 </div>
               </div>
 

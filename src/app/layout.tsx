@@ -69,6 +69,7 @@ const jsonLd = {
       founder: {
         '@type': 'Person',
         name: 'Rithik B',
+        jobTitle: 'Founder & CEO',
       },
       url: 'https://framelesshub.com',
       logo: 'https://framelesshub.com/logo.png',

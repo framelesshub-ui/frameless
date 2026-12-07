@@ -114,7 +114,7 @@ export default function AboutPageContent() {
               </div>
               <h3 className="text-2xl font-bold font-heading text-white mb-1">Rithik B</h3>
               <div className="text-xs font-mono text-[#0047ff] uppercase tracking-wider mb-6 font-semibold">
-                Founder
+                Founder &amp; CEO
               </div>
               <div className="space-y-4 text-sm text-[#A1A1AA] leading-relaxed">
                 <p>
